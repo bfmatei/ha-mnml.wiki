@@ -45,7 +45,7 @@ The theme lives in `config/themes/mnml-integration/`, which the integration owns
 
 ## Quick start
 
-The fastest start is the builder: open **MNML** in the sidebar and pick **Quick start**. MNML makes a dashboard with a tile for each room with lights, one for each person, and the system cards it finds the entities of, and puts it in the sidebar. **Step by step** lets you choose the rooms and their order, the people, the system cards and how pop-ups open first; either way, the dashboard's row opens the builder again to change it and **Rebuild**, and **Undo** goes back one rebuild. [Building a dashboard](Editing-in-the-UI#building-a-dashboard) has the details.
+The fastest start is the builder: open **MNML** in the sidebar and pick **Quick start**. MNML makes a dashboard with a tile for each room with lights, one for each person, and the system cards it finds the entities of, and puts it in the sidebar. **Step by step** lets you choose the rooms and their order, the people, the system cards and how pop-ups open first; either way, the dashboard's row opens the builder again to change it and **Rebuild**, and **Undo** goes back one rebuild. A dashboard is shared with **Share**, as a dashboard template without your home's areas, people or entities, and made from one with **From a template**, filled with the home that imports it. [Building a dashboard](Editing-in-the-UI#building-a-dashboard) and [Sharing a dashboard](Editing-in-the-UI#sharing-a-dashboard) have the details.
 
 To place cards by hand, add the one pop-up card anywhere on a dashboard; it takes no space:
 
@@ -87,6 +87,8 @@ The **MNML** panel in Home Assistant's sidebar, for admins, keeps the home's tem
 Slots and their discovery rules are set as sentences ("Find the first sensor with device class temperature in the area"). YAML is one tab among them.
 
 ![The template library](https://raw.githubusercontent.com/bfmatei/ha-mnml/main/docs/screenshots/panel-library.png)
+
+![The Simple tab of the template builder](https://raw.githubusercontent.com/bfmatei/ha-mnml/main/docs/screenshots/panel-simple.png)
 
 ![The builder](https://raw.githubusercontent.com/bfmatei/ha-mnml/main/docs/screenshots/panel-builder.png)
 
